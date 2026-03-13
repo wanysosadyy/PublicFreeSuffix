@@ -1,0 +1,14 @@
+{
+  "registrant": "wanysosad2024@gmail.com",
+  "domain": "wanysosad24",
+  "sld": "no.kg",
+  "nameservers": [
+    "chad.ns.cloudflare.com",
+    "dale.ns.cloudflare.com"
+  ],
+  "agree_to_agreements": {
+    "registration_and_use_agreement": true,
+    "acceptable_use_policy": true,
+    "privacy_policy": true
+  }
+}
